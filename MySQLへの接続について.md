@@ -6,11 +6,11 @@ Node.jsの「mysql」にはまだ実装されていないため(2019/09/08時点
 
 ## 解決策  
 認証方法を「mysql_native_password」に変更することで解決  
-以下のSQLをMySQLで流してください。(sqlビューアでも、コマンドプロンプトでもなんでも良い)  
+以下のSQLをMySQLで流す。  
 
-`ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'password'` 
+`ALTER USER '${userName}'@'localhost' IDENTIFIED WITH mysql_native_password BY '${password}'` 
 
-ユーザー名とパスワードは各自の環境に置き換えること  
+ユーザー名(${userName})とパスワード(${password})は各自のMySQLの情報に置き換えること  
 
 ## 参考サイト  
 1. https://qiita.com/monga3/items/6583c07a9b275b469608
